@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculatrice</title>
+</head>
+
+<body>
+    <div class="calculatrice">
+        <div class="space">
+            <div class="texte">calculatrice</div>
+            <div class="screen">
+                <input type="text" id="ecran" value="" disabled>
+            </div>
+        </div>
+
+        <div class="bouttons">
+            <button class="gray" onclick="effacer()">AC</button>
+            <button class="gray" onclick="ajouter('%')">%</button>
+            <button class="gray" onclick="ajouter('/')">/</button>
+            <button class="orange" onclick="ajouter('*')">x</button>
+
+            <button class="chiffre" onclick="ajouter('7')">7</button>
+            <button class="chiffre" onclick="ajouter('8')">8</button>
+            <button class="chiffre" onclick="ajouter('9')">9</button>
+            <button class="orange" onclick="ajouter('-')">-</button>
+
+            <button class="chiffre" onclick="ajouter('4')">4</button>
+            <button class="chiffre" onclick="ajouter('5')">5</button>
+            <button class="chiffre" onclick="ajouter('6')">6</button>
+            <button class="orange" onclick="ajouter('+')">+</button>
+
+            <button class="chiffre" onclick="ajouter('1')">1</button>
+            <button class="chiffre" onclick="ajouter('2')">2</button>
+            <button class="chiffre" onclick="ajouter('3')">3</button>
+            <button class="orange" onclick="calculer()">=</button>
+
+            <button class="chiffre_0" onclick="ajouter('0')">0</button>
+            <button class="chiffre" onclick="ajouter('.')">.</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
